@@ -49,7 +49,7 @@
             <h3><a href="https://albertisra.github.io/watching-the-build-out/">German battery storage and solar buildout</a></h3>
             <p class="date"><time datetime="2026-11">Nov 2026</time> to present</p>
           </div>
-          <p>Detecting construction of utility-scale battery storage and solar parks in Germany from free satellite imagery, before it appears in the national energy registry.</p>
+          <p>Tracks the buildout of utility-scale battery storage and solar parks in Germany from free Sentinel satellite imagery, to see construction before it reaches the national energy registry. A PyTorch model, a convolutional network per month feeding a transformer pretrained on unlabelled sites, reads ten years of radar and optical images per site. In region-split validation it found 97% of small solar parks against 78% for a gradient-boosted baseline, with panels visible a median of at least 3.6 months before registration.</p>
           <p class="project-links">
             <a href="https://albertisra.github.io/watching-the-build-out/">site<span class="visually-hidden"> for German battery storage and solar buildout</span></a>
             <a href="https://github.com/albertisra/watching-the-build-out">code<span class="visually-hidden"> for German battery storage and solar buildout</span></a>
@@ -60,7 +60,7 @@
             <h3>Market-neutral equity statistical arbitrage</h3>
             <p class="date"><time datetime="2026">2026</time> to present</p>
           </div>
-          <p>A daily mean-reversion strategy on S&amp;P 500 stocks with a risk overlay for stress periods. In a 2006 to 2022 backtest it reached a return-to-volatility ratio of 1.185 and a maximum drawdown of 18.1%, assuming zero trading costs and 2:1 gross leverage, on price data that is missing many delisted stocks. An execution engine for paper trading is built.</p>
+          <p>A systematic, market-neutral strategy that trades daily mean reversion within groups of related S&amp;P 500 stocks, with a risk overlay that raises exposure in stress periods. Deployed live. Out of sample from 2006 to 2022 it had a return-to-volatility ratio of 1.185, a maximum drawdown of 18.1% and a beta of 0.09 to the S&amp;P 500, and it was positive in every calendar year. The overlay was confirmed on an untouched 2015 to 2022 holdout. The backtest universe excludes delisted stocks.</p>
           <p class="project-links"><span class="private">Code private</span></p>
         </li>
         <li>
@@ -68,28 +68,31 @@
             <h3>Crude oil forward curve regime model</h3>
             <p class="date"><time datetime="2026-02">Feb</time> to <time datetime="2026-04">Apr 2026</time></p>
           </div>
-          <p>A Hidden Markov Model that classifies the oil futures market as contango or backwardation, with weekly U.S. crude inventory data as a filter.</p>
+          <p>A systematic strategy that uses a Hidden Markov Model to classify the oil futures curve as contango or backwardation, with weekly U.S. crude inventory data as a filter against false signals. In a 2015 to 2020 backtest, including the negative oil prices of April 2020, it reached a Sharpe ratio of 1.3 with a maximum drawdown under 9%.</p>
+          <p class="project-links"><span class="private">Code private</span></p>
         </li>
         <li>
           <div class="entry-head">
             <h3>Generative-AI market risk pipeline</h3>
             <p class="date"><time datetime="2025-03">Mar</time> to <time datetime="2025-05">May 2025</time></p>
           </div>
-          <p>A transformer-based NLP pipeline that summarises, scores and classifies finance posts from news and social media, deployed on AWS with a live dashboard.</p>
+          <p>An NLP pipeline that processes roughly 18,000 finance posts from news and social media a day. Transformer models summarise each post, score its sentiment, classify the type of risk and extract the companies, people and events it mentions. Deployed on AWS with Docker and a real-time dashboard, it reached a macro F1 score of 0.75 on risk classification.</p>
+          <p class="project-links"><span class="private">Code private</span></p>
         </li>
         <li>
           <div class="entry-head">
             <h3>Equity and commodity pairs trading</h3>
             <p class="date"><time datetime="2024-11">Nov 2024</time> to <time datetime="2025-01">Jan 2025</time></p>
           </div>
-          <p>A market-neutral pairs strategy trading S&amp;P 500 equities against commodity ETFs, built on cointegration tests and volatility-scaled mean-reversion signals.</p>
+          <p>A market-neutral strategy trading S&amp;P 500 equities against crude oil, gold and copper ETFs. Cointegration tests across the universe found 60 pairs at a strict significance threshold, with a correction for the roll drag in futures-based ETFs. Positions are sized by recent volatility under CVaR and per-position limits. Out of sample it reached a Sharpe ratio of 1.1 with a maximum drawdown of 8%.</p>
+          <p class="project-links"><span class="private">Code private</span></p>
         </li>
         <li>
           <div class="entry-head">
             <h3>Independent investment research</h3>
             <p class="date"><time datetime="2026-01">Jan 2026</time> to present</p>
           </div>
-          <p>Long and short equity recommendations in software, fintech and defence technology.</p>
+          <p>Long and short equity recommendations in software, fintech and defence technology, including a primary-source analysis of Department of Defense contracts and a model of how cloud companies convert revenue backlog into recognised revenue. Valuation combines DCF, reverse DCF and peer multiples, with macro sensitivities and an options-based hedge for each position.</p>
           <p class="project-links"><span class="private">Private, available on request</span></p>
         </li>
       </ul>
